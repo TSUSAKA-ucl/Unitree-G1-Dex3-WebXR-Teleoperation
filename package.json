@@ -15,6 +15,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@eslint/eslintrc": "^3.3.5",
     "aframe": "^1.7.1",
     "bootstrap": "^5.3.3",
     "mqtt": "^5.15.0",
@@ -24,5 +25,11 @@
     "react-dom": "^19.2.4",
     "sora-js-sdk": "^2025.1.0",
     "three": "^0.183.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^17.6.0"
   }
 }
